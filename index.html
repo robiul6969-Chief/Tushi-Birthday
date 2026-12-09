@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Tushi</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f5a8c7;
+  --deep-pink: #c94f86;
+  --rose: #f7d4df;
+  --gold: #d9a85b;
+  --cream: #fff8f5;
+  --ink: #63384d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 15%, #fff5fa 0, transparent 32%),
+    radial-gradient(circle at 85% 80%, #ffe0e9 0, transparent 35%),
+    linear-gradient(135deg, #fff8f6, #fce3ec 48%, #fff5f0);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .35;
+  background-image:
+    radial-gradient(#d9a85b 1px, transparent 1px),
+    radial-gradient(#e9a0bd 1px, transparent 1px);
+  background-size: 42px 42px, 67px 67px;
+  background-position: 0 0, 20px 30px;
+  animation: sparkleBg 18s linear infinite;
+  z-index: 0;
+}
+
+@keyframes sparkleBg {
+  to { background-position: 100px 120px, -80px 100px; }
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 35px 16px 60px;
+}
+
+.page {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  text-align: center;
+}
+
+section {
+  scroll-margin-top: 25px;
+}
+
+.top-label {
+  display: inline-block;
+  padding: 9px 20px;
+  border: 1px solid #e8bdcb;
+  border-radius: 50px;
+  color: #a75b7a;
+  background: rgba(255,255,255,.65);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  box-shadow: 0 8px 25px #d889a51a;
+  animation: fadeDown 1s ease both;
+}
+
+.hero-title {
+  margin-top: 20px;
+  color: var(--deep-pink);
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(48px, 10vw, 82px);
+  font-weight: 400;
+  line-height: 1.15;
+  text-shadow: 0 5px 20px #c94f8620;
+  animation: fadeUp 1s .15s ease both;
+}
+
+.name {
+  margin-top: 4px;
+  color: #a94b75;
+  font-size: clamp(25px, 5vw, 40px);
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  animation: fadeUp 1s .3s ease both;
+}
+
+.date {
+  margin-top: 12px;
+  color: #a77b8c;
+  font-size: 12px;
+  letter-spacing: 4px;
+  animation: fadeUp 1s .4s ease both;
+}
+
+.cake-area {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: 20px auto 12px;
+  display: grid;
+  place-items: center;
+  animation: floatCake 4s ease-in-out infinite;
+}
+
+.glow {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: #f3b3cd55;
+  filter: blur(18px);
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.cake {
+  position: relative;
+  width: 150px;
+  height: 120px;
+  margin-top: 40px;
+}
+
+.cake-top {
+  position: absolute;
+  top: 0;
+  left: 8px;
+  width: 134px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff0f4;
+  border: 2px solid #e9a7bf;
+  z-index: 3;
+}
+
+.cake-top::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 12px;
+  height: 13px;
+  border-radius: 50%;
+  background: #f4b8ce;
+}
+
+.cake-body {
+  position: absolute;
+  left: 8px;
+  top: 18px;
+  width: 134px;
+  height: 68px;
+  border-radius: 0 0 18px 18px;
+  background: linear-gradient(90deg, #e994b5, #f7c3d5 45%, #e994b5);
+  border-bottom: 6px solid #c96d93;
+  box-shadow: inset 0 -8px #d984a7;
+}
+
+.icing {
+  position: absolute;
+  left: 8px;
+  top: 26px;
+  width: 134px;
+  height: 26px;
+  z-index: 4;
+  background: #fff0f4;
+  border-radius: 0 0 13px 13px;
+  clip-path: polygon(0 0,100% 0,100% 65%,90% 100%,78% 55%,65% 100%,50% 58%,35% 100%,20% 55%,8% 100%,0 70%);
+}
+
+.cake-plate {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 150px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(#fff, #e8b8c8);
+  border: 2px solid #e3a8bc;
+}
+
+.candle {
+  position: absolute;
+  left: 72px;
+  top: -37px;
+  width: 8px;
+  height: 43px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(135deg, #fff 0 5px, #eaa0bc 5px 10px);
+  z-index: 5;
+}
+
+.flame {
+  position: absolute;
+  left: 68px;
+  top: -58px;
+  width: 16px;
+  height: 24px;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 50% 65%, #fff8b6 0 20%, #ffb347 45%, #f06d43 75%);
+  filter: drop-shadow(0 0 10px #ffb347);
+  transform-origin: bottom center;
+  animation: flicker .22s infinite alternate;
+  z-index: 6;
+}
+
+@keyframes flicker {
+  from { transform: rotate(-5deg) scale(.95); }
+  to { transform: rotate(5deg) scale(1.08); }
+}
+
+@keyframes floatCake {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(.9); opacity: .55; }
+  50% { transform: scale(1.08); opacity: .9; }
+}
+
+.intro {
+  margin: 0 auto;
+  max-width: 540px;
+  color: #8f6375;
+  font-size: 14px;
+  line-height: 1.9;
+  animation: fadeUp 1s .5s ease both;
+}
+
+.open-btn,
+.surprise-btn {
+  margin-top: 25px;
+  padding: 15px 29px;
+  border: 0;
+  border-radius: 50px;
+  color: white;
+  background: linear-gradient(135deg, #d96b98, #b94d7b);
+  box-shadow: 0 12px 28px #bd5c8438;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.open-btn:hover,
+.surprise-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px #bd5c8450;
+}
+
+.open-btn:active,
+.surprise-btn:active {
+  transform: scale(.97);
+}
+
+.open-btn span {
+  display: inline-block;
+  margin-left: 7px;
+  animation: heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+/* Long-page sections */
+.section {
+  margin-top: 95px;
+  padding: 0 8px;
+  animation: fadeUp 1s ease both;
+}
+
+.section-kicker {
+  color: #b77b91;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-top: 10px;
+  color: #b4527d;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(38px, 8vw, 58px);
+  font-weight: 400;
+}
+
+.section-description {
+  max-width: 550px;
+  margin: 12px auto 0;
+  color: #8f6375;
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.divider {
+  width: 100px;
+  height: 2px;
+  margin: 25px auto;
+  background: linear-gradient(90deg, transparent, #d9a85b, transparent);
+}
+
+/* Letter */
+.envelope-wrap {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(20px);
+  transition: max-height 1.2s ease, opacity .8s ease, transform .8s ease;
+}
+
+.envelope-wrap.show {
+  max-height: 1600px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.envelope {
+  position: relative;
+  width: min(100%, 620px);
+  margin: 35px auto 0;
+  padding: 35px 25px;
+  border: 1px solid #e8bdcb;
+  border-radius: 24px;
+  background: rgba(255,255,255,.78);
+  box-shadow: 0 22px 70px #b85d811c;
+  backdrop-filter: blur(8px);
+}
+
+.envelope::before,
+.envelope::after {
+  content: "✦";
+  position: absolute;
+  color: #d6a154;
+  font-size: 24px;
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+.envelope::before {
+  top: 14px;
+  left: 18px;
+}
+
+.envelope::after {
+  right: 18px;
+  bottom: 14px;
+  animation-delay: .7s;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: .35; transform: scale(.8) rotate(0); }
+  50% { opacity: 1; transform: scale(1.2) rotate(25deg); }
+}
+
+.letter-heading {
+  color: #b4527d;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(34px, 7vw, 48px);
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.letter-name {
+  color: #a94b75;
+  font-size: clamp(18px, 4vw, 24px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.letter-text {
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 16px;
+  line-height: 2;
+  color: #755363;
+  white-space: pre-line;
+}
+
+.signature {
+  margin-top: 25px;
+  color: #b4527d;
+  font-family: "Great Vibes", cursive;
+  font-size: 34px;
+}
+
+/* Wish cards */
+.wish-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 650px;
+  margin: 30px auto 0;
+}
+
+.wish-card {
+  min-height: 155px;
+  padding: 24px 18px;
+  border: 1px solid #edcbd7;
+  border-radius: 22px;
+  background: rgba(255,255,255,.67);
+  box-shadow: 0 12px 35px #b85d8110;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.wish-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px #b85d8120;
+}
+
+.wish-icon {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.wish-card h3 {
+  color: #b4527d;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.wish-card p {
+  color: #8f6375;
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Birthday quote */
+.quote-box {
+  position: relative;
+  max-width: 600px;
+  margin: 30px auto 0;
+  padding: 35px 25px;
+  border-radius: 26px;
+  border: 1px solid #edcbd7;
+  background: linear-gradient(135deg, #fffafc, #fff0f5);
+  box-shadow: 0 15px 45px #b85d8115;
+}
+
+.quote-mark {
+  color: #d9a85b;
+  font-family: Georgia, serif;
+  font-size: 60px;
+  line-height: .8;
+}
+
+.quote-text {
+  margin-top: 12px;
+  color: #a05275;
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: clamp(17px, 4vw, 21px);
+  line-height: 1.9;
+}
+
+.quote-small {
+  margin-top: 16px;
+  color: #b18a99;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* Final surprise */
+.final-card {
+  max-width: 600px;
+  margin: 30px auto 0;
+  padding: 35px 24px;
+  border: 1px solid #e8bdcb;
+  border-radius: 28px;
+  background: rgba(255,255,255,.76);
+  box-shadow: 0 20px 60px #b85d8118;
+}
+
+.final-card .big-heart {
+  display: inline-block;
+  font-size: 48px;
+  animation: heartbeat 1.5s infinite;
+}
+
+.final-message {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height .8s ease, opacity .6s ease, margin .6s ease;
+}
+
+.final-message.show {
+  max-height: 350px;
+  opacity: 1;
+  margin-top: 22px;
+}
+
+.final-message p {
+  color: #8f6375;
+  font-family: "Hind Siliguri", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.final-message .final-name {
+  margin-top: 15px;
+  color: #b4527d;
+  font-family: "Great Vibes", cursive;
+  font-size: 36px;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -40px;
+  color: #e38bab;
+  pointer-events: none;
+  z-index: 2;
+  animation: floatHeart linear forwards;
+  opacity: .65;
+}
+
+@keyframes floatHeart {
+  0% { transform: translateY(0) rotate(0); opacity: 0; }
+  15% { opacity: .7; }
+  100% { transform: translateY(-110vh) rotate(35deg); opacity: 0; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+  margin-top: 75px;
+  color: #b18a99;
+  font-size: 10px;
+  letter-spacing: 3px;
+  line-height: 2;
+}
+
+@media (max-width: 520px) {
+  main { padding: 24px 13px 45px; }
+  .cake-area { transform: scale(.9); margin: 10px auto; }
+  .section { margin-top: 75px; }
+  .envelope { padding: 28px 18px; }
+  .letter-text { font-size: 15px; }
+  .section-description { font-size: 15px; }
+  .wish-grid { grid-template-columns: 1fr; }
+  .wish-card { min-height: auto; }
+  .quote-box { padding: 30px 19px; }
+}
+</style>
+</head>
+
+<body>
+<main>
+<div class="page">
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="top-label">A little celebration for you</div>
+
+    <h1 class="hero-title">Happy Birthday</h1>
+    <div class="name">Tushi</div>
+    <div class="date">NOVEMBER 25 · YOUR SPECIAL DAY</div>
+
+    <div class="cake-area" aria-label="Birthday cake with a candle">
+      <div class="glow"></div>
+      <div class="cake">
+        <div class="flame"></div>
+        <div class="candle"></div>
+        <div class="cake-top"></div>
+        <div class="cake-body"></div>
+        <div class="icing"></div>
+        <div class="cake-plate"></div>
+      </div>
+    </div>
+
+    <p class="intro">
+      A little birthday surprise, made especially for you.
+      Wishing you a day full of happiness, smiles, and beautiful memories.
+    </p>
+
+    <button class="open-btn" id="openBtn" onclick="openLetter()">
+      A birthday letter for you <span>♡</span>
+    </button>
+  </section>
+
+  <!-- LETTER -->
+  <section class="section" id="letterSection">
+    <div class="section-kicker">A little note for you</div>
+    <h2 class="section-title">A Birthday Letter</h2>
+    <p class="section-description">
+      কিছু কথা, কিছু শুভকামনা—সবই তোমার এই বিশেষ দিনের জন্য।
+    </p>
+    <div class="divider"></div>
+
+    <div class="envelope-wrap" id="letter">
+      <div class="envelope">
+        <div class="letter-heading">Dear Tushi</div>
+        <div class="letter-name">A Special Birthday Wish</div>
+
+        <div class="letter-text">Happy Birthday Mam, many many happy returns of the day.
+
+জন্মদিনের অনেক অনেক শুভেচ্ছা আপনাকে। জীবনে অনেক এগিয়ে যান, পরীক্ষায় ভালো ফলাফল করেন, এই দোয়া রইলো। আর ট্রিট চাইলে ট্রিট দেবেন 🙂।
+
+Again, HAPPY BIRTHDAY 🥳</div>
+
+        <div class="signature">With best wishes,</div>
+        <div class="letter-name">Nowmi</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WISHES -->
+  <section class="section" id="wishes">
+    <div class="section-kicker">Only the best for you</div>
+    <h2 class="section-title">A Few Little Wishes</h2>
+    <p class="section-description">
+      তোমার আগামী দিনগুলো সুন্দর হোক—এই কামনায় রইল কয়েকটি ছোট্ট শুভকামনা।
+    </p>
+
+    <div class="wish-grid">
+      <div class="wish-card">
+        <div class="wish-icon">🌸</div>
+        <h3>Happiness</h3>
+        <p>তোমার প্রতিটি দিন ভরে উঠুক আনন্দ, হাসি আর সুন্দর মুহূর্তে।</p>
+      </div>
+
+      <div class="wish-card">
+        <div class="wish-icon">✨</div>
+        <h3>Success</h3>
+        <p>জীবনের প্রতিটি ধাপে এগিয়ে যাও সাফল্য আর আত্মবিশ্বাস নিয়ে।</p>
+      </div>
+
+      <div class="wish-card">
+        <div class="wish-icon">📚</div>
+        <h3>Good Results</h3>
+        <p>পরীক্ষায় ভালো ফলাফল করো, তোমার পরিশ্রম সার্থক হোক।</p>
+      </div>
+
+      <div class="wish-card">
+        <div class="wish-icon">🤍</div>
+        <h3>Peace & Blessings</h3>
+        <p>তোমার জীবনে থাকুক শান্তি, সুস্থতা আর অফুরন্ত বরকত।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="section" id="birthday-note">
+    <div class="section-kicker">A little reminder</div>
+    <h2 class="section-title">Your Day, Your Smile</h2>
+
+    <div class="quote-box">
+      <div class="quote-mark">“</div>
+      <p class="quote-text">
+        আজকের দিনটা তোমার। মন খুলে হাসো, আনন্দ করো,
+        আর তোমার চারপাশের সুন্দর মুহূর্তগুলো উপভোগ করো।
+        তোমার জন্য রইল অনেক অনেক শুভকামনা।
+      </p>
+      <div class="quote-small">HAPPY BIRTHDAY, TUSHI</div>
+    </div>
+  </section>
+
+  <!-- FINAL SURPRISE -->
+  <section class="section" id="surprise">
+    <div class="section-kicker">One last little surprise</div>
+    <h2 class="section-title">Before You Go...</h2>
+    <p class="section-description">
+      তোমার জন্য শেষ একটা ছোট্ট শুভেচ্ছা রইল।
+    </p>
+
+    <div class="final-card">
+      <div class="big-heart">💗</div>
+      <h3 style="color:#b4527d; margin-top:12px; font-size:20px;">
+        Make a wish!
+      </h3>
+      <p class="section-description">
+        তোমার মনের সব ভালো ইচ্ছা পূরণ হোক।
+      </p>
+
+      <button class="surprise-btn" id="surpriseBtn" onclick="showSurprise()">
+        Open Your Surprise ✨
+      </button>
+
+      <div class="final-message" id="finalMessage">
+        <p>
+          Happy Birthday, Tushi! 🥳<br>
+          অনেক ভালো থেকো, হাসিখুশি থেকো।
+          তোমার জন্য রইল অনেক দোয়া আর শুভকামনা।
+        </p>
+        <div class="final-name">From Nowmi</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    MADE WITH LOVE · FOR YOUR SPECIAL DAY<br>
+    HAPPY BIRTHDAY, TUSHI ♡
+  </div>
+
+</div>
+</main>
+
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+  const button = document.getElementById("openBtn");
+
+  letter.classList.add("show");
+  button.innerHTML = 'Your birthday letter is open ♡';
+  button.disabled = true;
+
+  setTimeout(() => {
+    document.getElementById("letterSection").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }, 250);
+}
+
+function showSurprise() {
+  const message = document.getElementById("finalMessage");
+  const button = document.getElementById("surpriseBtn");
+
+  message.classList.add("show");
+  button.textContent = "Surprise opened ♡";
+  button.disabled = true;
+
+  for (let i = 0; i < 18; i++) {
+    setTimeout(createHeart, i * 100);
+  }
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.textContent = ["♡", "♥", "✦", "❀", "✨"][Math.floor(Math.random() * 5)];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 15000);
+}
+
+setInterval(createHeart, 650);
+</script>
+</body>
+  </html>
